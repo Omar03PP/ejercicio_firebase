@@ -1,10 +1,11 @@
 import 'package:firebase_core/firebase_core.dart';
 
 const firebaseConfig = FirebaseOptions(
-  apiKey: "AIzaSyCXVpd2d-LgBnmhPKxfs71yJbHfNhsND1E", 
-  appId: "1:444989685257:web:324f1d8097cd24380c42d8", 
-  messagingSenderId: "444989685257", 
-  projectId: "database-omarpinto",
-  storageBucket: "database-omarpinto.firebasestorage.app",
-  authDomain: "database-omarpinto.firebaseapp.com"
+  apiKey: "AIzaSyABBE6abpnTF15g550Mo3v52Uk01C0viWA",
+  authDomain: "examen-ii-parcial-a4ede.firebaseapp.com",
+  projectId: "examen-ii-parcial-a4ede",
+  storageBucket: "examen-ii-parcial-a4ede.firebasestorage.app",
+  messagingSenderId: "532174601647",
+  appId: "1:532174601647:web:6ac9dfccc5a0cd7520435a",
+  measurementId: "G-CJ9TX6NGXH"
   );
